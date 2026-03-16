@@ -1,0 +1,59 @@
+{
+  "kind": "collectionType",
+  "collectionName": "squads",
+  "info": {
+    "singularName": "squad",
+    "pluralName": "squads",
+    "displayName": "Squad"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "name": {
+      "type": "string",
+      "required": true
+    },
+    "foto": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "photoUrl": {
+      "type": "string"
+    },
+    "roster": {
+      "type": "relation",
+      "relation": "manyToMany",
+      "target": "api::player.player",
+      "mappedBy": "squads"
+    },
+    "results": {
+      "type": "relation",
+      "relation": "manyToMany",
+      "target": "api::result.result",
+      "mappedBy": "squads"
+    },
+    "standings": {
+      "type": "relation",
+      "relation": "manyToMany",
+      "target": "api::standing.standing",
+      "mappedBy": "squads"
+    },
+    "tipo": {
+      "type": "enumeration",
+      "enum": [
+        "BASKET - M",
+        "BASKET - F",
+        "PALLAVOLO",
+        "MINIBASKET & MINIVOLLEY"
+      ]
+    }
+  }
+}

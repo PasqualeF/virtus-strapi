@@ -1,0 +1,52 @@
+{
+  "kind": "collectionType",
+  "collectionName": "comunicazionis",
+  "info": {
+    "singularName": "comunicazioni",
+    "pluralName": "comunicazionis",
+    "displayName": "Comunicazioni"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "titolo": {
+      "type": "string",
+      "required": true
+    },
+    "descrizione": {
+      "type": "text",
+      "required": true
+    },
+    "data": {
+      "type": "date",
+      "required": true
+    },
+    "tipo": {
+      "type": "enumeration",
+      "required": true,
+      "default": "standard",
+      "enum": [
+        "urgente",
+        "importante",
+        "standard"
+      ]
+    },
+    "autore": {
+      "type": "component",
+      "component": "comunicazioni.autore",
+      "repeatable": false
+    },
+    "allegato": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    }
+  }
+}

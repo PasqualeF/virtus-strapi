@@ -1,0 +1,51 @@
+{
+  "kind": "collectionType",
+  "collectionName": "palestre",
+  "info": {
+    "singularName": "palestra",
+    "pluralName": "palestre",
+    "displayName": "Palestra"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "nome": {
+      "type": "string",
+      "required": true
+    },
+    "descrizione": {
+      "type": "text"
+    },
+    "indirizzo": {
+      "type": "string",
+      "required": true
+    },
+    "lat": {
+      "type": "decimal"
+    },
+    "lng": {
+      "type": "decimal"
+    },
+    "immagine": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "servizi": {
+      "type": "json"
+    },
+    "prenotabile": {
+      "type": "boolean",
+      "required": true,
+      "default": false
+    },
+    "slug": {
+      "type": "uid",
+      "targetField": "nome"
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "kind": "collectionType",
+  "collectionName": "categoria_eventos",
+  "info": {
+    "singularName": "categoria-evento",
+    "pluralName": "categoria-eventos",
+    "displayName": "Categoria Evento"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "nome": {
+      "type": "string",
+      "required": true,
+      "unique": true
+    },
+    "descrizione": {
+      "type": "text"
+    },
+    "colore": {
+      "type": "string",
+      "default": "#3b82f6"
+    },
+    "icona": {
+      "type": "string"
+    },
+    "eventi": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::evento.evento",
+      "mappedBy": "categoria"
+    }
+  }
+}

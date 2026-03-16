@@ -1,0 +1,92 @@
+{
+  "kind": "collectionType",
+  "collectionName": "eventi",
+  "info": {
+    "singularName": "evento",
+    "pluralName": "eventi",
+    "displayName": "Evento"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "categoria": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::categoria-evento.categoria-evento",
+      "inversedBy": "eventi"
+    },
+    "titolo": {
+      "type": "string",
+      "required": true
+    },
+    "descrizione": {
+      "type": "text",
+      "required": true
+    },
+    "dataInizio": {
+      "type": "date"
+    },
+    "dataFine": {
+      "type": "date"
+    },
+    "orarioInizio": {
+      "type": "time"
+    },
+    "orarioFine": {
+      "type": "time"
+    },
+    "location": {
+      "type": "string"
+    },
+    "richiedeIscrizione": {
+      "type": "boolean",
+      "default": false
+    },
+    "postiDisponibili": {
+      "type": "integer",
+      "min": 1
+    },
+    "etaMinima": {
+      "type": "integer"
+    },
+    "etaMaxima": {
+      "type": "integer"
+    },
+    "costo": {
+      "type": "decimal"
+    },
+    "istruzioni": {
+      "type": "text"
+    },
+    "stato": {
+      "type": "enumeration",
+      "enum": [
+        "PROGRAMMATO",
+        "IN_CORSO",
+        "CONCLUSO",
+        "ANNULLATO"
+      ]
+    },
+    "immagine": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "files",
+        "images"
+      ]
+    },
+    "programma": {
+      "type": "component",
+      "component": "comunicazioni.programma-item",
+      "repeatable": true
+    },
+    "iscrizioni": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::iscrizione-evento.iscrizione-evento",
+      "mappedBy": "evento"
+    }
+  }
+}

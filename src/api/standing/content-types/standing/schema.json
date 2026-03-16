@@ -1,0 +1,29 @@
+{
+  "kind": "collectionType",
+  "collectionName": "standings",
+  "info": {
+    "singularName": "standing",
+    "pluralName": "standings",
+    "displayName": "Standing"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "squadra": {
+      "type": "string",
+      "required": true
+    },
+    "punti": {
+      "type": "integer",
+      "required": true
+    },
+    "squads": {
+      "type": "relation",
+      "relation": "manyToMany",
+      "target": "api::squad.squad",
+      "inversedBy": "standings"
+    }
+  }
+}

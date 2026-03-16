@@ -1,0 +1,49 @@
+{
+  "kind": "collectionType",
+  "collectionName": "newss",
+  "info": {
+    "singularName": "news",
+    "pluralName": "newss",
+    "displayName": "News"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "titolo": {
+      "type": "string",
+      "required": true
+    },
+    "descrizione": {
+      "type": "text",
+      "required": true
+    },
+    "data": {
+      "type": "date",
+      "required": true
+    },
+    "immagine": {
+      "type": "media",
+      "multiple": false,
+      "required": true,
+      "allowedTypes": [
+        "images",
+        "files"
+      ]
+    },
+    "categoria": {
+      "type": "enumeration",
+      "enum": [
+        "Squadra",
+        "Campionato",
+        "Giovanili",
+        "Eventi",
+        "Allenamenti"
+      ]
+    },
+    "contenuto": {
+      "type": "text"
+    }
+  }
+}

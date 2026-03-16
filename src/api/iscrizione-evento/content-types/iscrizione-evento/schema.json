@@ -1,0 +1,49 @@
+{
+  "kind": "collectionType",
+  "collectionName": "iscrizione_eventos",
+  "info": {
+    "singularName": "iscrizione-evento",
+    "pluralName": "iscrizione-eventos",
+    "displayName": "Iscrizione Evento"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "evento": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::evento.evento",
+      "inversedBy": "iscrizioni"
+    },
+    "nome": {
+      "type": "string",
+      "required": true
+    },
+    "cognome": {
+      "type": "string",
+      "required": true
+    },
+    "email": {
+      "type": "string",
+      "required": true
+    },
+    "telefono": {
+      "type": "string"
+    },
+    "eta": {
+      "type": "integer"
+    },
+    "note": {
+      "type": "text"
+    },
+    "dataIscrizione": {
+      "type": "datetime"
+    },
+    "confermata": {
+      "type": "boolean",
+      "default": true
+    }
+  }
+}

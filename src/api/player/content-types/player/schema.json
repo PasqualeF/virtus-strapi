@@ -1,0 +1,41 @@
+{
+  "kind": "collectionType",
+  "collectionName": "players",
+  "info": {
+    "singularName": "player",
+    "pluralName": "players",
+    "displayName": "Player"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "numero": {
+      "type": "integer"
+    },
+    "nome": {
+      "type": "string",
+      "required": true
+    },
+    "cognome": {
+      "type": "string",
+      "required": true
+    },
+    "posizione": {
+      "type": "string"
+    },
+    "dataNascita": {
+      "type": "date"
+    },
+    "altezza": {
+      "type": "integer"
+    },
+    "squads": {
+      "type": "relation",
+      "relation": "manyToMany",
+      "target": "api::squad.squad",
+      "inversedBy": "roster"
+    }
+  }
+}

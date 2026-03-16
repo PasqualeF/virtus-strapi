@@ -1,0 +1,25 @@
+{
+  "collectionName": "components_comunicazioni_autores",
+  "info": {
+    "displayName": "autore"
+  },
+  "options": {},
+  "attributes": {
+    "nome": {
+      "type": "string"
+    },
+    "ruolo": {
+      "type": "enumeration",
+      "enum": [
+        "Head Coach",
+        "Assistant Coach",
+        "Team Manager",
+        "Presidente",
+        "Direttore Sportivo",
+        "Segretario",
+        "Staff Medico"
+      ]
+    }
+  },
+  "config": {}
+}

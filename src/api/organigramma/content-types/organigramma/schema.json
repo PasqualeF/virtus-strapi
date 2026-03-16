@@ -1,0 +1,29 @@
+{
+  "kind": "collectionType",
+  "collectionName": "organigrammas",
+  "info": {
+    "singularName": "organigramma",
+    "pluralName": "organigrammas",
+    "displayName": "Organigramma"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "societa": {
+      "type": "enumeration",
+      "enum": [
+        "Virtus Taranto",
+        "Polisportiva 74020",
+        "Support_o"
+      ]
+    },
+    "staff_members": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::staff-member.staff-member",
+      "mappedBy": "organigramma"
+    }
+  }
+}

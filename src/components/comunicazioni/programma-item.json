@@ -1,0 +1,25 @@
+{
+  "collectionName": "components_comunicazioni_programma_items",
+  "info": {
+    "displayName": "Programma Item"
+  },
+  "options": {},
+  "attributes": {
+    "orario": {
+      "type": "time"
+    },
+    "attivita": {
+      "type": "string"
+    },
+    "descrizione": {
+      "type": "text"
+    },
+    "durata": {
+      "type": "time"
+    },
+    "relatore": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}
